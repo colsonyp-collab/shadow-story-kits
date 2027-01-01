@@ -1,0 +1,180 @@
+{
+  "id": "good-samaritan",
+  "title": "The Good Samaritan",
+  "ref": "Luke 10:25-37",
+  "minutes": 5,
+  "verses": true,
+  "source": "Retold in simple English from the World English Bible (public domain).",
+  "scenes": [
+    {
+      "title": "A question for Jesus",
+      "use": [],
+      "light": "Lamp on, empty screen. Voices only.",
+      "lines": [
+        ["25", "Narrator", "One day a man who knew the law of God very well stood up to test Jesus."],
+        ["25", "Law teacher", "Teacher, what must I do to live forever with God?"],
+        ["26", "Jesus", "What does the law say? How do you read it?"],
+        [
+          "27",
+          "Law teacher",
+          "Love the Lord your God with all your heart, all your soul, all your strength and all your mind. And love your neighbor as yourself."
+        ],
+        ["28", "Jesus", "That is right. Do this, and you will live."],
+        ["29", "Law teacher", "But who is my neighbor?"],
+        ["", "Narrator", "So Jesus told him a story."]
+      ]
+    },
+    {
+      "title": "Danger on the road",
+      "use": ["traveler", "robber", "hurt"],
+      "light": "The traveler walks in. The robber runs in with his club raised. Turn the lamp off for a moment. When it comes back on, both are gone and the hurt man is lying there.",
+      "lines": [
+        ["30", "Narrator", "A man was walking down the road from Jerusalem to Jericho."],
+        [
+          "30",
+          "Narrator",
+          "Robbers came! They took his clothes. They beat him. Then they ran away and left him half dead."
+        ],
+        ["", "Hurt man", "Help! Will somebody help me?"]
+      ]
+    },
+    {
+      "title": "Two men pass by",
+      "use": ["hurt", "priest", "levite"],
+      "light": "Each man walks in, stops, looks, and goes past along the far edge of the screen. Leave a silence after each one.",
+      "lines": [
+        [
+          "31",
+          "Narrator",
+          "By chance a priest came down that road. He saw the man. He passed by on the other side."
+        ],
+        [
+          "32",
+          "Narrator",
+          "Then a Levite, a helper in the temple, came to the same place. He saw the man too. And he passed by on the other side."
+        ]
+      ]
+    },
+    {
+      "title": "The one who stopped",
+      "use": ["hurt", "samaritan", "donkey", "ride"],
+      "light": "The Samaritan walks in with the donkey and bends over the hurt man. Take both puppets away, then bring in the hurt man riding the donkey.",
+      "lines": [
+        [
+          "",
+          "Narrator",
+          "Then came a man from Samaria. In those days, Jews and Samaritans were not friends."
+        ],
+        ["33", "Narrator", "But when the Samaritan saw the hurt man, his heart was full of care for him."],
+        ["34", "Narrator", "He went to him. He put oil and wine on his wounds and wrapped them up."],
+        ["34", "Narrator", "He put the man on his own animal and took him to an inn."]
+      ]
+    },
+    {
+      "title": "At the inn",
+      "use": ["inn", "ride", "samaritan", "innkeeper"],
+      "light": "Hold the inn at one side. The donkey arrives with the hurt man. The innkeeper comes out with his lamp to meet the Samaritan.",
+      "lines": [
+        ["34", "Narrator", "And there he took care of him."],
+        ["35", "Narrator", "The next day he took out two silver coins and gave them to the innkeeper."],
+        [
+          "35",
+          "Samaritan",
+          "Take care of him. If you spend more than this, I will pay you back when I return."
+        ]
+      ]
+    },
+    {
+      "title": "Who was the neighbor?",
+      "use": ["samaritan", "hurt"],
+      "light": "Bring back the Samaritan and the hurt man. Hold them still until the end.",
+      "lines": [
+        [
+          "36",
+          "Jesus",
+          "Three men saw him. Which one was a neighbor to the man who was hurt by the robbers?"
+        ],
+        ["37", "Law teacher", "The one who was kind to him."],
+        ["37", "Jesus", "Go and do the same."]
+      ]
+    }
+  ],
+  "puppets": [
+    {
+      "id": "traveler",
+      "name": "The traveler",
+      "by": "height",
+      "mm": 150,
+      "art": "art/good-samaritan/traveler.svg"
+    },
+    {
+      "id": "robber",
+      "name": "The robber",
+      "by": "height",
+      "mm": 150,
+      "art": "art/good-samaritan/robber.svg"
+    },
+    {
+      "id": "hurt",
+      "name": "The hurt man",
+      "by": "width",
+      "mm": 165,
+      "art": "art/good-samaritan/hurt.svg"
+    },
+    {
+      "id": "priest",
+      "name": "The priest",
+      "by": "height",
+      "mm": 158,
+      "art": "art/good-samaritan/priest.svg"
+    },
+    {
+      "id": "levite",
+      "name": "The Levite",
+      "by": "height",
+      "mm": 150,
+      "art": "art/good-samaritan/levite.svg"
+    },
+    {
+      "id": "samaritan",
+      "name": "The Samaritan",
+      "by": "height",
+      "mm": 142,
+      "art": "art/good-samaritan/samaritan.svg"
+    },
+    {
+      "id": "donkey",
+      "name": "The donkey",
+      "by": "height",
+      "mm": 130,
+      "art": "art/good-samaritan/donkey.svg"
+    },
+    {
+      "id": "ride",
+      "name": "Hurt man on the donkey",
+      "by": "height",
+      "mm": 170,
+      "art": "art/good-samaritan/ride.svg"
+    },
+    {
+      "id": "inn",
+      "name": "The inn",
+      "by": "width",
+      "mm": 210,
+      "art": "art/good-samaritan/inn.svg"
+    },
+    {
+      "id": "innkeeper",
+      "name": "The innkeeper",
+      "by": "height",
+      "mm": 150,
+      "art": "art/good-samaritan/innkeeper.svg"
+    }
+  ],
+  "hero": [
+    ["inn", 850, 378, 1.4],
+    ["donkey", 50, 376, 1.35],
+    ["samaritan", 290, 378, 1.75],
+    ["hurt", 540, 376, 1.6]
+  ]
+}
