@@ -1,0 +1,184 @@
+{
+  "id": "noah-and-the-dove",
+  "title": "Noah and the Dove",
+  "ref": "Genesis 7:12-8:22",
+  "minutes": 5,
+  "verses": true,
+  "source": "Retold in simple English from the World English Bible (public domain). The raven is from freesvg.org (CC0).",
+  "scenes": [
+    {
+      "title": "Rain and more rain",
+      "use": ["ark", "waves", "cloud"],
+      "light": "The cloud comes in first. Lift the ark slowly, with the waves moving in front of it. Tap your fingers on a table for the rain.",
+      "lines": [
+        ["7:12", "Narrator", "It rained and rained. Forty days! Forty nights!"],
+        [
+          "7:17",
+          "Narrator",
+          "The water rose higher and higher. It lifted the big boat, the ark, up off the ground."
+        ],
+        [
+          "7:23",
+          "Narrator",
+          "Everything outside was under the water. But Noah was safe in the ark, with his family and the animals."
+        ],
+        ["", "Noah's family", "Will the rain ever stop?"]
+      ]
+    },
+    {
+      "title": "God remembers Noah",
+      "use": ["ark", "waves", "cloud", "sun"],
+      "light": "Blow softly for the wind. Take the cloud away and bring in the sun. Lower the waves little by little, until the ark stands still.",
+      "lines": [
+        [
+          "8:1",
+          "Narrator",
+          "God remembered Noah, and every animal with him. God sent a wind over the earth."
+        ],
+        ["8:2", "Narrator", "The rain stopped."],
+        ["8:3", "Narrator", "Slowly, slowly, the water went down."],
+        ["8:4", "Narrator", "Then the ark came to rest on the mountains of Ararat."]
+      ]
+    },
+    {
+      "title": "The raven and the dove",
+      "use": ["ark", "waves", "raven", "dove", "hand"],
+      "light": "The raven flies from one side to the other and does not land. Then the dove flies out, turns in a circle and comes back to the hand.",
+      "lines": [
+        ["8:6", "Narrator", "After forty days, Noah opened the window."],
+        ["8:7", "Narrator", "He sent out a raven. It flew here and there, until the land was dry."],
+        ["8:8", "Narrator", "Then he sent out a dove. Was the water gone?"],
+        [
+          "8:9",
+          "Narrator",
+          "The dove found no place to rest her feet. There was still water everywhere. So she flew back."
+        ],
+        ["8:9", "Narrator", "Noah put out his hand and brought her inside."],
+        ["", "Noah", "Come in, little one. We will wait."]
+      ]
+    },
+    {
+      "title": "A green leaf",
+      "use": ["ark", "dove", "olive", "hand"],
+      "light": "Hold the olive branch against the beak of the dove and fly them in together. Stop for a moment so that everyone sees the leaves.",
+      "lines": [
+        ["8:10", "Narrator", "Noah waited seven more days. Then he sent the dove out again."],
+        ["8:11", "Narrator", "In the evening she came back. Look! In her beak was a fresh olive leaf."],
+        ["", "Noah", "A leaf! Something is growing!"],
+        ["8:11", "Narrator", "So Noah knew that the water was going down."],
+        [
+          "8:12",
+          "Narrator",
+          "He waited seven more days and sent the dove out once more. This time she did not come back."
+        ],
+        ["", "Narrator", "She had found a home."]
+      ]
+    },
+    {
+      "title": "Out of the ark",
+      "use": ["ark", "family"],
+      "light": "Take the waves away. The family walks out of the ark, slowly, as if the ground is new.",
+      "lines": [
+        ["8:13", "Narrator", "Noah looked out. The ground was dry!"],
+        ["8:16", "God", "Come out of the ark, you and your family."],
+        ["8:17", "God", "Bring out every animal with you, so they can fill the earth again."],
+        ["8:18", "Narrator", "So Noah came out, with his wife, his sons and their wives."],
+        ["8:19", "Narrator", "And all the animals came out too."]
+      ]
+    },
+    {
+      "title": "A promise",
+      "use": ["family", "altar", "sun", "moon"],
+      "light": "The family stands beside the altar. Bring the sun across the top of the screen, then the moon. Turn the lamp off after the last line.",
+      "lines": [
+        ["8:20", "Narrator", "Noah built an altar and gave an offering to thank God."],
+        ["8:21", "God", "I will never again destroy every living thing, as I have done."],
+        [
+          "8:22",
+          "God",
+          "As long as the earth lasts, there will be planting and harvest, cold and heat, summer and winter, day and night."
+        ],
+        ["", "Narrator", "God remembered Noah. And God keeps his promises."]
+      ]
+    }
+  ],
+  "puppets": [
+    {
+      "id": "ark",
+      "name": "The ark",
+      "by": "width",
+      "mm": 230,
+      "art": "art/noah-and-the-dove/ark.png"
+    },
+    {
+      "id": "waves",
+      "name": "The waves",
+      "by": "width",
+      "mm": 230,
+      "art": "art/noah-and-the-dove/waves.png"
+    },
+    {
+      "id": "cloud",
+      "name": "The rain cloud",
+      "by": "width",
+      "mm": 150,
+      "art": "art/noah-and-the-dove/cloud.png"
+    },
+    {
+      "id": "sun",
+      "name": "The sun",
+      "by": "width",
+      "mm": 120,
+      "art": "art/noah-and-the-dove/sun.png"
+    },
+    {
+      "id": "moon",
+      "name": "The moon",
+      "by": "height",
+      "mm": 110,
+      "art": "art/noah-and-the-dove/moon.png"
+    },
+    {
+      "id": "raven",
+      "name": "The raven",
+      "by": "width",
+      "mm": 120,
+      "art": "art/noah-and-the-dove/raven.svg"
+    },
+    {
+      "id": "dove",
+      "name": "The dove",
+      "by": "height",
+      "mm": 110,
+      "art": "art/noah-and-the-dove/dove.png"
+    },
+    {
+      "id": "olive",
+      "name": "The olive branch",
+      "by": "width",
+      "mm": 110,
+      "art": "art/noah-and-the-dove/olive.png"
+    },
+    {
+      "id": "hand",
+      "name": "Noah's hand",
+      "by": "width",
+      "mm": 170,
+      "art": "art/noah-and-the-dove/hand.png"
+    },
+    {
+      "id": "family",
+      "name": "Noah's family",
+      "by": "width",
+      "mm": 220,
+      "art": "art/noah-and-the-dove/family.png"
+    },
+    {
+      "id": "altar",
+      "name": "The altar",
+      "by": "height",
+      "mm": 140,
+      "art": "art/noah-and-the-dove/altar.png"
+    }
+  ]
+}

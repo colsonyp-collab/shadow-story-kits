@@ -27,7 +27,7 @@
     {
       "title": "Danger on the road",
       "use": ["traveler", "robber", "hurt"],
-      "light": "The traveler walks in. The robber runs in with his club raised. Turn the lamp off for a moment. When it comes back on, both are gone and the hurt man is lying there.",
+      "light": "The traveler walks in. The robber runs in with his club and his sack. Turn the lamp off for a moment. When it comes back on, both are gone and the hurt man is lying there.",
       "lines": [
         ["30", "Narrator", "A man was walking down the road from Jerusalem to Jericho."],
         [
@@ -57,8 +57,8 @@
     },
     {
       "title": "The one who stopped",
-      "use": ["hurt", "samaritan", "donkey", "ride"],
-      "light": "The Samaritan walks in with the donkey and bends over the hurt man. Take both puppets away, then bring in the hurt man riding the donkey.",
+      "use": ["hurt", "samaritan", "ride"],
+      "light": "The Samaritan walks in leading his donkey and stops by the hurt man. Take both puppets away, then bring in the hurt man riding the donkey.",
       "lines": [
         [
           "",
@@ -72,8 +72,8 @@
     },
     {
       "title": "At the inn",
-      "use": ["inn", "ride", "samaritan", "innkeeper"],
-      "light": "Hold the inn at one side. The donkey arrives with the hurt man. The innkeeper comes out with his lamp to meet the Samaritan.",
+      "use": ["ride", "bed", "innkeeper", "money"],
+      "light": "The donkey crosses the screen and leaves. Show the hurt man in bed. Then change to the innkeeper at his counter, and hold the money bag beside him when the coins are mentioned.",
       "lines": [
         ["34", "Narrator", "And there he took care of him."],
         ["35", "Narrator", "The next day he took out two silver coins and gave them to the innkeeper."],
@@ -105,76 +105,75 @@
       "name": "The traveler",
       "by": "height",
       "mm": 150,
-      "art": "art/good-samaritan/traveler.svg"
+      "art": "art/good-samaritan/traveler.png"
     },
     {
       "id": "robber",
       "name": "The robber",
       "by": "height",
-      "mm": 150,
-      "art": "art/good-samaritan/robber.svg"
+      "mm": 145,
+      "art": "art/good-samaritan/robber.png"
     },
     {
       "id": "hurt",
       "name": "The hurt man",
       "by": "width",
-      "mm": 165,
-      "art": "art/good-samaritan/hurt.svg"
+      "mm": 175,
+      "art": "art/good-samaritan/hurt.png"
     },
     {
       "id": "priest",
       "name": "The priest",
       "by": "height",
-      "mm": 158,
-      "art": "art/good-samaritan/priest.svg"
+      "mm": 155,
+      "art": "art/good-samaritan/priest.png"
     },
     {
       "id": "levite",
       "name": "The Levite",
       "by": "height",
       "mm": 150,
-      "art": "art/good-samaritan/levite.svg"
+      "art": "art/good-samaritan/levite.png"
     },
     {
       "id": "samaritan",
-      "name": "The Samaritan",
-      "by": "height",
-      "mm": 142,
-      "art": "art/good-samaritan/samaritan.svg"
-    },
-    {
-      "id": "donkey",
-      "name": "The donkey",
-      "by": "height",
-      "mm": 130,
-      "art": "art/good-samaritan/donkey.svg"
+      "name": "The Samaritan and his donkey",
+      "by": "width",
+      "mm": 235,
+      "art": "art/good-samaritan/samaritan.png"
     },
     {
       "id": "ride",
-      "name": "Hurt man on the donkey",
-      "by": "height",
-      "mm": 170,
-      "art": "art/good-samaritan/ride.svg"
+      "name": "The Samaritan helps him ride",
+      "by": "width",
+      "mm": 240,
+      "art": "art/good-samaritan/ride.png"
     },
     {
-      "id": "inn",
-      "name": "The inn",
+      "id": "bed",
+      "name": "The hurt man in bed",
       "by": "width",
-      "mm": 210,
-      "art": "art/good-samaritan/inn.svg"
+      "mm": 185,
+      "art": "art/good-samaritan/bed.png"
     },
     {
       "id": "innkeeper",
       "name": "The innkeeper",
-      "by": "height",
-      "mm": 150,
-      "art": "art/good-samaritan/innkeeper.svg"
+      "by": "width",
+      "mm": 215,
+      "art": "art/good-samaritan/innkeeper.png"
+    },
+    {
+      "id": "money",
+      "name": "Money bag",
+      "by": "width",
+      "mm": 90,
+      "art": "art/good-samaritan/money.png"
     }
   ],
   "hero": [
-    ["inn", 850, 378, 1.4],
-    ["donkey", 50, 376, 1.35],
-    ["samaritan", 290, 378, 1.75],
-    ["hurt", 540, 376, 1.6]
+    ["hurt", 110, 374, 1.75],
+    ["samaritan", 450, 376, 1.55],
+    ["innkeeper", 870, 372, 1.3]
   ]
 }

@@ -8,16 +8,17 @@ const { chromium } = require(process.env.PLAYWRIGHT || 'playwright');
   const browser = await chromium.launch(),
     page = await browser.newPage();
   for (const f of ['earcut.min.js', 'engine.js']) await page.addScriptTag({ path: path.join(root, f) });
-  const order = ['good-samaritan', 'fox-and-crow'],
+  const order = ['good-samaritan', 'noah-and-the-dove', 'tortoise-and-hare'],
     kits = [];
   for (const id of order) {
     const kit = JSON.parse(fs.readFileSync(path.join(root, 'stories', id + '.json'), 'utf8'));
     for (const p of kit.puppets) {
-      const svg = fs.readFileSync(path.join(root, p.art), 'utf8');
+      const type = p.art.endsWith('.svg') ? 'image/svg+xml' : 'image/png';
+      const url = `data:${type};base64,` + fs.readFileSync(path.join(root, p.art)).toString('base64');
       const made = await page.evaluate(
-        async ({ svg, by, mm }) => {
+        async ({ url, by, mm }) => {
           const im = new Image();
-          im.src = 'data:image/svg+xml,' + encodeURIComponent(svg);
+          im.src = url;
           await im.decode();
           const k = 2200 / Math.max(im.width, im.height),
             c = document.createElement('canvas');
@@ -36,7 +37,7 @@ const { chromium } = require(process.env.PLAYWRIGHT || 'playwright');
               .join('');
           return { w: r(b.width), h: r(b.height), d, pieces: b.solidPieces, bridges: b.note.bridges };
         },
-        { svg, by: p.by, mm: p.mm },
+        { url, by: p.by, mm: p.mm },
       );
       console.log(id, p.id, made.w + ' x ' + made.h + ' mm', 'pieces', made.pieces, 'bridges', made.bridges);
       if (made.pieces !== 1) throw new Error(p.id + ' is not one piece');

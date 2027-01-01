@@ -578,7 +578,7 @@
   img = pixels(
     g => {
       let x = 20;
-      for (const id of ['traveler', 'donkey', 'inn']) {
+      for (const id of ['traveler', 'robber', 'innkeeper']) {
         const p = by(id),
           k = 560 / Math.max(p.w, p.h);
         g.setTransform(k, 0, 0, k, x, 20 + 560 - p.h * k);

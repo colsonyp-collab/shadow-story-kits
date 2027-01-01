@@ -1,0 +1,109 @@
+{
+  "id": "tortoise-and-hare",
+  "title": "The Tortoise and the Hare",
+  "ref": "A fable from Aesop",
+  "minutes": 4,
+  "verses": false,
+  "source": "Retold in simple English. All puppets are from freesvg.org (CC0, free to use).",
+  "scenes": [
+    {
+      "title": "The hare laughs",
+      "use": ["hare-sitting", "tortoise", "fox"],
+      "light": "The hare sits in the middle. The tortoise walks in very slowly. The fox comes in at the end.",
+      "lines": [
+        ["", "Narrator", "Hare was the fastest animal in the field. She told everyone about it, every day."],
+        ["", "Hare", "Look at you, Tortoise! Do you ever get anywhere?"],
+        ["", "Tortoise", "I do. Sooner than you think. Let us race!"],
+        ["", "Hare", "A race? With you? Ha ha ha!"],
+        ["", "Fox", "I will be the judge. Run to the flag. The first one there wins!"]
+      ]
+    },
+    {
+      "title": "Ready, steady, go!",
+      "use": ["hare-running", "tortoise", "fox"],
+      "light": "The fox stands at one side. At the word \"Go!\" the hare shoots across the screen and is gone. The tortoise takes small, even steps.",
+      "lines": [
+        ["", "Fox", "Ready? Steady? Go!"],
+        ["", "Narrator", "Whoosh! Hare was gone."],
+        ["", "Narrator", "Step. Step. Step. Tortoise began to walk."],
+        ["", "Tortoise", "One step, and then one more."]
+      ]
+    },
+    {
+      "title": "A little rest",
+      "use": ["tree", "hare-resting", "tortoise"],
+      "light": "The hare lies under the tree. The tortoise goes past her without stopping. Ask the children to say \"step, step, step\" in a whisper.",
+      "lines": [
+        ["", "Narrator", "Hare looked back. She could not see Tortoise at all."],
+        ["", "Hare", "This is too easy. I have time for a little rest under this tree."],
+        ["", "Narrator", "She closed her eyes. Soon she was asleep."],
+        ["", "Narrator", "Step. Step. Step. Along came Tortoise. He was tired too. But he did not stop."]
+      ]
+    },
+    {
+      "title": "The flag",
+      "use": ["flag", "tortoise", "hare-running", "fox"],
+      "light": "Hold the flag at one side with the fox next to it. Bring the tortoise close to the flag before the hare runs in.",
+      "lines": [
+        ["", "Narrator", "Hare woke up. The sun was low in the sky."],
+        ["", "Hare", "Oh no! The race!"],
+        ["", "Narrator", "She ran faster than she had ever run before. But look who was at the flag!"],
+        ["", "Fox", "Tortoise wins!"],
+        ["", "Hare", "But I am faster than you!"],
+        ["", "Tortoise", "Yes, you are. But I kept going."],
+        ["", "Narrator", "Slow and steady wins the race."]
+      ]
+    }
+  ],
+  "puppets": [
+    {
+      "id": "tortoise",
+      "name": "The tortoise",
+      "by": "width",
+      "mm": 140,
+      "art": "art/tortoise-and-hare/tortoise.svg"
+    },
+    {
+      "id": "hare-sitting",
+      "name": "Hare, sitting",
+      "by": "height",
+      "mm": 130,
+      "art": "art/tortoise-and-hare/hare-sitting.svg"
+    },
+    {
+      "id": "hare-running",
+      "name": "Hare, running",
+      "by": "width",
+      "mm": 170,
+      "art": "art/tortoise-and-hare/hare-running.svg"
+    },
+    {
+      "id": "hare-resting",
+      "name": "Hare, resting",
+      "by": "width",
+      "mm": 150,
+      "art": "art/tortoise-and-hare/hare-resting.svg"
+    },
+    {
+      "id": "fox",
+      "name": "The fox",
+      "by": "width",
+      "mm": 180,
+      "art": "art/tortoise-and-hare/fox.svg"
+    },
+    {
+      "id": "tree",
+      "name": "The tree",
+      "by": "width",
+      "mm": 230,
+      "art": "art/tortoise-and-hare/tree.svg"
+    },
+    {
+      "id": "flag",
+      "name": "The finish flag",
+      "by": "height",
+      "mm": 200,
+      "art": "art/tortoise-and-hare/flag.svg"
+    }
+  ]
+}

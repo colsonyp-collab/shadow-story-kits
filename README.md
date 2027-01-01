@@ -15,21 +15,22 @@ Open `index.html` in a browser. There is nothing to install. `tutorial.html` sho
 - Shows every repair in color before you download
 - Makes STL files for 3D printing, or a full-size PDF to cut out
 - Converts many pictures at once
-- Includes two shows with scripts: The Good Samaritan, and The Fox and the Crow
+- Includes three shows with scripts: The Good Samaritan, Noah and the Dove, and The Tortoise and the Hare
 
 ## Files
 
-| File                   | What it is                                                           |
-| ---------------------- | -------------------------------------------------------------------- |
-| `index.html`, `app.js` | the page and its controls                                            |
-| `engine.js`            | the converter                                                        |
-| `stories/`, `art/`     | scripts and puppet pictures                                          |
-| `kits.js`              | made from those two by `node tools/build-kits.js` (needs Playwright) |
-| `tests/`               | run with `node --test tests/*.test.js`                               |
+| File                    | What it is                                                           |
+| ----------------------- | -------------------------------------------------------------------- |
+| `index.html`, `app.js`  | the page and its controls                                            |
+| `engine.js`             | the converter                                                        |
+| `stories/`, `art/`      | scripts and puppet pictures                                          |
+| `kits.js`               | made from those two by `node tools/build-kits.js` (needs Playwright) |
+| `tools/draw-puppets.js` | draws the Bible story puppets                                        |
+| `tests/`                | run with `node --test tests/*.test.js`                               |
 
 ## How AI was used
 
-Claude, an AI assistant by Anthropic, wrote the code, drew the Good Samaritan puppets and drafted the scripts, working from the author's idea, workflow, test pictures and reviews.
+Claude, an AI assistant by Anthropic, wrote the code, drew the Bible story puppets and drafted the scripts, working from the author's idea, workflow, test pictures and reviews.
 
 ## History
 
@@ -37,8 +38,20 @@ The first version was made on December 27, 2026. This repository was started on 
 
 ## Credits
 
-- The Fox and the Crow: crow, cheese and tree icons by Lorc, fox icon by Caro Asercion, from [game-icons.net](https://game-icons.net), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Adapted: recolored, bridged, thickened, and the crow combined with the cheese.
-- The Good Samaritan script is retold from the World English Bible, which is in the public domain.
+- The Good Samaritan and Noah and the Dove puppets were drawn for this project by `tools/draw-puppets.js`, which Claude wrote. The raven is listed below.
+- The two Bible scripts are retold from the World English Bible, which is in the public domain.
 - `earcut.min.js` is by Mapbox, ISC License.
+- These pictures are from freesvg.org, where each page marks them CC0 (public domain). They were traced into plain outlines, small holes in the tree were filled, and the resting hare was turned to lie flat.
+
+| Puppet        | Source                                                                                                                   |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Tortoise      | [giant-tortoise-silhouette](https://freesvg.org/giant-tortoise-silhouette)                                               |
+| Hare, sitting | [silhouette-vector-illustration-of-rabbit](https://freesvg.org/silhouette-vector-illustration-of-rabbit)                 |
+| Hare, running | [jumping-rabbit-silhouette](https://freesvg.org/jumping-rabbit-silhouette)                                               |
+| Hare, resting | [sitting-hare-after-albrecht-durer-in-olive-tones](https://freesvg.org/sitting-hare-after-albrecht-durer-in-olive-tones) |
+| Fox           | [fox-silhouette](https://freesvg.org/fox-silhouette)                                                                     |
+| Tree          | [green-gradient-tree-silhouette](https://freesvg.org/green-gradient-tree-silhouette)                                     |
+| Finish flag   | [racing-flag-vector-graphics](https://freesvg.org/racing-flag-vector-graphics)                                           |
+| Raven         | [raven-silhouette-vector-image8543](https://freesvg.org/raven-silhouette-vector-image8543)                               |
 
 No license has been chosen for the rest yet.
